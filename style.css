@@ -1,0 +1,473 @@
+/* 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #ffb6d9,
+        #d8b4fe,
+        #a5c8ff,
+        #ffc6a8
+    );
+}
+
+.clock-container {
+    width: 90%;
+    max-width: 500px;
+    padding: 45px 30px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px rgba(130, 60, 150, 0.3),
+        0 0 30px rgba(255, 255, 255, 0.5);
+
+    backdrop-filter: blur(15px);
+}
+
+.clock-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #e84393,
+        #9b59b6,
+        #5271ff,
+        #ff9966
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(2px 3px 5px rgba(120, 40, 130, 0.3));
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #e84393,
+        #9b59b6,
+        #5271ff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.clock-box {
+    padding: 30px 15px;
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, 0.35);
+
+    box-shadow:
+        0 10px 30px rgba(130, 60, 150, 0.25),
+        inset 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+#clock {
+    font-size: 55px;
+    font-weight: bold;
+    letter-spacing: 4px;
+
+    background: linear-gradient(
+        135deg,
+        #e84393,
+        #9b59b6,
+        #5271ff,
+        #ff9966
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(2px 4px 5px rgba(120, 40, 130, 0.35));
+}
+
+.clock-box p {
+    margin-top: 12px;
+    font-size: 15px;
+    color: #7b3f83;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .clock-container {
+        width: 85%;
+        max-width: 450px;
+        padding: 40px 25px;
+    }
+
+    .clock-icon {
+        font-size: 48px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .clock-box {
+        padding: 25px 12px;
+    }
+
+    #clock {
+        font-size: 48px;
+        letter-spacing: 3px;
+    }
+
+    .clock-box p {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .clock-container {
+        width: 100%;
+        padding: 30px 18px;
+        border-radius: 25px;
+    }
+
+    .clock-icon {
+        font-size: 40px;
+        margin-bottom: 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .clock-box {
+        padding: 25px 10px;
+        border-radius: 18px;
+    }
+
+    #clock {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+
+    .clock-box p {
+        font-size: 12px;
+        margin-top: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+
+
+@media (max-width: 360px) {
+
+    .clock-container {
+        padding: 25px 12px;
+    }
+
+    .clock-icon {
+        font-size: 35px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+    }
+
+    #clock {
+        font-size: 30px;
+        letter-spacing: 1px;
+    }
+
+    .clock-box p {
+        font-size: 11px;
+    }
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #050505,
+        #0a1020,
+        #080d18,
+        #000000
+    );
+}
+
+.clock-container {
+    width: 90%;
+    max-width: 500px;
+    padding: 45px 30px;
+    text-align: center;
+
+    background: rgba(10, 15, 30, 0.85);
+    border: 2px solid rgba(0, 149, 255, 0.4);
+    border-radius: 30px;
+
+    box-shadow:
+        0 0 20px rgba(0, 149, 255, 0.2),
+        0 0 45px rgba(0, 100, 255, 0.15),
+        inset 0 0 25px rgba(0, 149, 255, 0.08);
+
+    backdrop-filter: blur(15px);
+}
+
+.clock-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 12px #008cff);
+}
+
+h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #00d4ff,
+        #008cff,
+        #6a5cff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 0 10px rgba(0, 149, 255, 0.7));
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 35px;
+    color: #83cfff;
+
+    text-shadow:
+        0 0 8px rgba(0, 149, 255, 0.6);
+}
+
+.clock-box {
+    padding: 30px 15px;
+    border-radius: 22px;
+
+    background: rgba(0, 20, 45, 0.8);
+
+    border: 1px solid rgba(0, 149, 255, 0.35);
+
+    box-shadow:
+        0 0 20px rgba(0, 149, 255, 0.2),
+        0 0 40px rgba(0, 100, 255, 0.12),
+        inset 0 0 20px rgba(0, 149, 255, 0.08);
+}
+
+#clock {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 4px;
+
+    color: #38caff;
+
+    text-shadow:
+        0 0 5px #00aaff,
+        0 0 10px #008cff,
+        0 0 20px #0077ff,
+        0 0 35px rgba(0, 140, 255, 0.8);
+}
+
+.clock-box p {
+    margin-top: 12px;
+    font-size: 15px;
+    color: #75caff;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    text-shadow: 0 0 8px rgba(0, 149, 255, 0.6);
+}
+
+/* AM / PM */
+#ampm {
+    font-size: 20px;
+    font-weight: bold;
+    color: #38caff;
+
+    text-shadow:
+        0 0 8px #008cff,
+        0 0 18px #0077ff;
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+    .clock-container {
+        width: 85%;
+        max-width: 450px;
+        padding: 40px 25px;
+    }
+
+    .clock-icon {
+        font-size: 48px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .clock-box {
+        padding: 25px 12px;
+    }
+
+    #clock {
+        font-size: 48px;
+        letter-spacing: 3px;
+    }
+
+    .clock-box p {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .clock-container {
+        width: 100%;
+        padding: 30px 18px;
+        border-radius: 25px;
+    }
+
+    .clock-icon {
+        font-size: 40px;
+        margin-bottom: 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .clock-box {
+        padding: 25px 10px;
+        border-radius: 18px;
+    }
+
+    #clock {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+
+    #ampm {
+        font-size: 18px;
+    }
+
+    .clock-box p {
+        font-size: 12px;
+        margin-top: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+/* Small Mobile Responsive */
+@media (max-width: 360px) {
+
+    .clock-container {
+        padding: 25px 12px;
+    }
+
+    .clock-icon {
+        font-size: 35px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+    }
+
+    #clock {
+        font-size: 30px;
+        letter-spacing: 1px;
+    }
+
+    #ampm {
+        font-size: 15px;
+    }
+
+    .clock-box p {
+        font-size: 11px;
+    }
+}
